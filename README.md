@@ -5,8 +5,6 @@
 
 ### Estudante de Ciência da Computação | Java Developer
 
-Engenheiro de Software em formação, focado em lógica backend e soluções robustas.
-
 [![Email](https://img.shields.io/badge/EMAIL-121212?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucas.renzo.unp@gmail.com)
 [![Linkedin](https://img.shields.io/badge/LINKEDIN-121212?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-renzo-258641404/)
 [![GitHub](https://img.shields.io/badge/GITHUB-121212?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Renzolucas_)
